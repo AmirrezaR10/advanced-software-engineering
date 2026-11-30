@@ -9,7 +9,7 @@ This repository contains programming exercises, training tasks, homework, and su
 - **Course:** مهندسی نرم‌افزار پیشرفته (Advanced Software Engineering)
 - **Level:** Master's
 - **Instructor:** Majid Aboutalebi
-- **Term:** To be announced
+
 
 ## Repository structure
 
