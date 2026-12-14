@@ -1,0 +1,100 @@
+﻿// Created by Microsoft (R) C/C++ Compiler Version 14.52.37029.0 (01c2c0dc).
+//
+// E:\Uni\Mohandesi Narmafzar\Practice\Seri 1\CalculatorCOMClient\CalculatorCOMClient\CalculatorCOMClient\x64\Debug\CalculatorCOM.tlh
+//
+// C++ source equivalent of type library CalculatorCOM.tlb
+// compiler-generated file - DO NOT EDIT!
+
+#pragma once
+#pragma pack(push, 8)
+
+#include <comdef.h>
+
+namespace CalculatorCOMLib {
+
+//
+// Forward references and typedefs
+//
+
+struct __declspec(uuid("35b68ebb-89af-46b3-aa36-1c710c46ded8"))
+/* LIBID */ __CalculatorCOMLib;
+struct /* coclass */ Calculator;
+struct __declspec(uuid("6a49e79d-ca76-43c8-8760-35b9bf152123"))
+/* dual interface */ ICalculator;
+
+//
+// Smart pointer typedef declarations
+//
+
+_COM_SMARTPTR_TYPEDEF(ICalculator, __uuidof(ICalculator));
+
+//
+// Type library items
+//
+
+struct __declspec(uuid("31a9945f-5493-45d6-bda6-488516db5d09"))
+Calculator;
+    // [ default ] interface ICalculator
+
+struct __declspec(uuid("6a49e79d-ca76-43c8-8760-35b9bf152123"))
+ICalculator : IDispatch
+{
+    //
+    // Wrapper methods for error-handling
+    //
+
+    double Add (
+        double a,
+        double b );
+    double Subtract (
+        double a,
+        double b );
+    double Multiply (
+        double a,
+        double b );
+    double Divide (
+        double a,
+        double b );
+
+    //
+    // Raw methods provided by interface
+    //
+
+      virtual HRESULT __stdcall raw_Add (
+        /*[in]*/ double a,
+        /*[in]*/ double b,
+        /*[out,retval]*/ double * result ) = 0;
+      virtual HRESULT __stdcall raw_Subtract (
+        /*[in]*/ double a,
+        /*[in]*/ double b,
+        /*[out,retval]*/ double * result ) = 0;
+      virtual HRESULT __stdcall raw_Multiply (
+        /*[in]*/ double a,
+        /*[in]*/ double b,
+        /*[out,retval]*/ double * result ) = 0;
+      virtual HRESULT __stdcall raw_Divide (
+        /*[in]*/ double a,
+        /*[in]*/ double b,
+        /*[out,retval]*/ double * result ) = 0;
+};
+
+//
+// Named GUID constants initializations
+//
+
+extern "C" const GUID __declspec(selectany) LIBID_CalculatorCOMLib =
+    {0x35b68ebb,0x89af,0x46b3,{0xaa,0x36,0x1c,0x71,0x0c,0x46,0xde,0xd8}};
+extern "C" const GUID __declspec(selectany) CLSID_Calculator =
+    {0x31a9945f,0x5493,0x45d6,{0xbd,0xa6,0x48,0x85,0x16,0xdb,0x5d,0x09}};
+extern "C" const GUID __declspec(selectany) IID_ICalculator =
+    {0x6a49e79d,0xca76,0x43c8,{0x87,0x60,0x35,0xb9,0xbf,0x15,0x21,0x23}};
+
+//
+// Wrapper method implementations
+//
+
+#include "E:\Uni\Mohandesi Narmafzar\Practice\Seri 1\CalculatorCOMClient\CalculatorCOMClient\CalculatorCOMClient\x64\Debug\CalculatorCOM.tli"
+
+} // namespace CalculatorCOMLib
+
+#pragma pack(pop)

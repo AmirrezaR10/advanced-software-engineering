@@ -1,0 +1,26 @@
+HKCR
+{
+	SimpleCalculatorCOM.Calculator.1 = s 'Calculator class'
+	{
+		CLSID = s '{31a9945f-5493-45d6-bda6-488516db5d09}'
+	}
+	SimpleCalculatorCOM.Calculator = s 'Calculator class'
+	{		
+		CurVer = s 'SimpleCalculatorCOM.Calculator.1'
+	}
+	NoRemove CLSID
+	{
+		ForceRemove {31a9945f-5493-45d6-bda6-488516db5d09} = s 'Calculator class'
+		{
+			ProgID = s 'SimpleCalculatorCOM.Calculator.1'
+			VersionIndependentProgID = s 'SimpleCalculatorCOM.Calculator'
+			ForceRemove Programmable
+			InprocServer32 = s '%MODULE%'
+			{
+				val ThreadingModel = s 'Apartment'
+			}
+			TypeLib = s '{35b68ebb-89af-46b3-aa36-1c710c46ded8}'
+			Version = s '1.0'
+		}
+	}
+}

@@ -1,0 +1,55 @@
+
+import "oaidl.idl";
+import "ocidl.idl";
+import "shobjidl.idl";
+
+[
+    object,
+    uuid(6a49e79d-ca76-43c8-8760-35b9bf152123),
+    dual,
+    nonextensible,
+    pointer_default(unique)
+]
+interface ICalculator : IDispatch
+{
+    [id(1)] HRESULT Add(
+        [in] DOUBLE a,
+        [in] DOUBLE b,
+        [out, retval] DOUBLE* result
+    );
+
+    [id(2)] HRESULT Subtract(
+        [in] DOUBLE a,
+        [in] DOUBLE b,
+        [out, retval] DOUBLE* result
+    );
+
+    [id(3)] HRESULT Multiply(
+        [in] DOUBLE a,
+        [in] DOUBLE b,
+        [out, retval] DOUBLE* result
+    );
+
+    [id(4)] HRESULT Divide(
+        [in] DOUBLE a,
+        [in] DOUBLE b,
+        [out, retval] DOUBLE* result
+    );
+};
+
+[
+    uuid(35b68ebb-89af-46b3-aa36-1c710c46ded8),
+    version(1.0)
+]
+library CalculatorCOMLib
+{
+    importlib("stdole2.tlb");
+
+    [
+        uuid(31a9945f-5493-45d6-bda6-488516db5d09)
+    ]
+        coclass Calculator
+    {
+        [default] interface ICalculator;
+    };
+};

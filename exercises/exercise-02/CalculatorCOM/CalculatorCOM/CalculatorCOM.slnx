@@ -1,0 +1,11 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="CalculatorCOM/CalculatorCOM.vcxproj" />
+  <Project Path="CalculatorCOMPS/CalculatorCOMPS.vcxproj">
+    <BuildDependency Project="CalculatorCOM/CalculatorCOM.vcxproj" />
+    <Build Project="false" />
+  </Project>
+</Solution>
